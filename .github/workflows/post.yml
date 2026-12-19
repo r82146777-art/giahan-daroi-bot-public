@@ -41,6 +41,7 @@ jobs:
           BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
           CHANNEL_LINK: ${{ secrets.CHANNEL_LINK }}
           CHAT_ID: ${{ secrets.CHAT_ID }}
+          BOT_ARCHIVE_KEY: ${{ secrets.BOT_ARCHIVE_KEY }}
           FORCE: ${{ github.event.inputs.force || 'false' }}
         run: python bot.py
 
